@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\C++\Student Marks Analysis System (C++ Project)\Student Marks Analysis System (C++ Project)\Source.cpp(19,23): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+D:\C++\Student Marks Analysis System (C++ Project)\Student Marks Analysis System (C++ Project)\Source.cpp(58,23): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Student Marks Analysis System (C++ Project).vcxproj -> D:\C++\Student Marks Analysis System (C++ Project)\x64\Debug\Student Marks Analysis System (C++ Project).exe
